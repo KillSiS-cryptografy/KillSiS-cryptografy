@@ -1,16 +1,30 @@
-## Hi there 👋
+# KillSiS
 
-<!--
-**KillSiS-cryptografy/KillSiS-cryptografy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Security-minded builder creating tools, computer-vision experiments, and interactive web experiences.**
 
-Here are some ideas to get you started:
+I build practical projects at the intersection of cybersecurity, automation, and creative technology — from account-protection tools to real-time camera effects powered by on-device machine learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Focus areas
+
+- **Cybersecurity tools** — account protection, login monitoring, and defensive automation
+- **Computer vision** — real-time face and hand tracking in the browser
+- **Creative coding** — interactive visual effects, ASCII art, and generative interfaces
+- **Web development** — JavaScript, HTML, CSS, and Python
+
+## Featured projects
+
+- **Cerber Instagram Guard** — login-alert monitoring with a trusted-device whitelist
+- **KillSiS X-Ray Scan** — skeleton overlay revealed inside draggable scan boxes
+- **KillSiS Hand Powers** — gesture-controlled elemental effects using hand tracking
+- **KillSiS Face AI** — real-time facial expression detection
+- **KillSiS Crimson Eye** — animated ASCII eye that follows your finger
+
+## Tech stack
+
+`Python` · `JavaScript` · `HTML/CSS` · `MediaPipe` · `FastAPI` · `Docker` · `Kotlin`
+
+## Connect
+
+- Instagram: [@zerobyte10001](https://www.instagram.com/zerobyte10001/)
+
+> Build. Break. Learn. Rebuild stronger.
